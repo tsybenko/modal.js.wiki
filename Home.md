@@ -1,1 +1,3 @@
-Welcome to the modal.js wiki!
+# Entities
+
+* [Triggers](https://github.com/tsybenko/modal.js/wiki/Triggers)
