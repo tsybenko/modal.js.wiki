@@ -1,5 +1,3 @@
-# Triggers
-
 Triggers - is a DOM elements bound with any DOM event type that will invoke toggle method when event happen.
 
 ## Usage example
