@@ -1,4 +1,4 @@
-Hooks - is the methods of Modal instance will invoke function that passed as argument.
+Hooks - are the methods of Modal instance will invoke function that passed as argument.
 
 ***
 
